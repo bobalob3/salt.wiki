@@ -8,7 +8,7 @@ The above command...
 
 Alternative ways to target minions 
 
-Query the grains data on the minion
+Query the [grains](Grains) data on the minion
 ```bash
 salt -G 'os:Ubuntu' test.ping
 ```
