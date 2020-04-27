@@ -4,3 +4,4 @@
 
  [Manual commands and salt basics](Manual-commands---salt-basics)
 
+ [Grains](Grains)
