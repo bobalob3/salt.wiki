@@ -1,0 +1,1 @@
+I'm currently learning [saltstack](https://www.saltstack.com/) and I've created this repo to store my test files as I do it. 
