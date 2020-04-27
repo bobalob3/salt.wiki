@@ -1,3 +1,6 @@
 # Basic level docs
- [Master and minion install steps](Master-and-minion-install-steps)	
- [Manual commands and salt basics](Manual-commands---salt-basics)	
+
+ [Master and minion install steps](Master-and-minion-install-steps)
+
+ [Manual commands and salt basics](Manual-commands---salt-basics)
+
