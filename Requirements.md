@@ -8,5 +8,5 @@ Here you can see three different requirements. Two based around other functions 
     - require:
       - user: rh-user
       - pkg: common_packages
-      - sls: nodejs_package
+      - sls: base_install.nodejs_package
 ```
