@@ -6,6 +6,8 @@
 
  [Grains](Grains)
 
+ [Pillar](Pillar)
+
 # State files
 
 [.sls files](Salt-states)
