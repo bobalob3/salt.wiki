@@ -8,6 +8,8 @@
 
  [Pillar](Pillar)
 
+ [Orchestration](Orchestration)
+
 # State files
 
 [.sls files](Salt-states)
