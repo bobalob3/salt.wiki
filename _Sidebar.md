@@ -15,3 +15,7 @@
 [Requirements](Requirements)
 
 [Variables/Jinja](Jinja-templating)
+
+# [Pillar](Pillar)
+
+[Salt mine] (Salt-Mine)
