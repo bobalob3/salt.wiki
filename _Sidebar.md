@@ -18,4 +18,4 @@
 
 # [Pillar](Pillar)
 
-[Salt mine] (Salt-Mine)
+[Salt mine](Salt-Mine)
